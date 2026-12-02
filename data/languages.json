@@ -3,23 +3,23 @@
   "languages": [
     {
       "name": "Python",
-      "pct": 50.47
+      "pct": 48.93
     },
     {
       "name": "JavaScript",
-      "pct": 20.49
+      "pct": 19.87
     },
     {
       "name": "TypeScript",
-      "pct": 19.02
+      "pct": 18.44
     },
     {
       "name": "C",
-      "pct": 7.98
+      "pct": 7.73
     },
     {
       "name": "Java",
-      "pct": 2.04
+      "pct": 5.02
     }
   ]
 }
